@@ -1,6 +1,6 @@
 # Medication Prescribing Web Application
 
-Aplikasi web peresepan obat yang dibangun menggunakan **Laravel Framework** sebagai bagian dari Mini Project Test pada RS Delta Surya. Aplikasi ini memfasilitasi alur kerja antara Dokter (pemeriksaan & resep) dan Apoteker (pembayaran & cetak resi).
+Aplikasi web peresepan obat yang dibangun menggunakan **Laravel 12 Framework** sebagai bagian dari Mini Project Test pada RS Delta Surya. Aplikasi ini memfasilitasi alur kerja antara Dokter (pemeriksaan & resep) dan Apoteker (pembayaran & cetak resi).
 
 ## 📋 Fitur Utama
 
@@ -42,8 +42,8 @@ Ikuti langkah berikut untuk menjalankan project di local environment Anda:
 **1. Clone Repository**
 
 ```bash
-git clone https://github.com/username-anda/nama-repo.git
-cd nama-repo
+git clone https://github.com/dickyhikam/test-deltasurya.git
+cd test-deltasurya
 ```
 
 **2. Install Dependencies**
